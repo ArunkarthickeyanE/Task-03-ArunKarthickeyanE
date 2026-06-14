@@ -1,0 +1,63 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI",sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#f5f7fa;
+transition:all 0.4s ease;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+text-align:center;
+width:350px;
+transition:all 0.4s ease;
+}
+
+h1{
+margin-bottom:15px;
+color:#333;
+}
+
+p{
+margin-bottom:25px;
+color:#666;
+}
+
+button{
+padding:12px 24px;
+border:none;
+border-radius:10px;
+background:#2563eb;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:translateY(-2px);
+}
+
+.dark{
+background:#111827;
+}
+
+.dark .card{
+background:#1f2937;
+}
+
+.dark h1,
+.dark p{
+color:white;
+}
